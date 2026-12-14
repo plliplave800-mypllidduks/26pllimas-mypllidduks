@@ -816,7 +816,7 @@ const { ParticleLayer, referenceTreePoint, trunkPoint, snowPoint, skyPoint, apex
 const { Atmosphere, CelestialStar }=__require("src/effects/atmosphere.js");
 const { InterfaceController }=__require("src/ui/interface.js");
 const { AsterumOpening }=__require("src/effects/opening.js");
-const { journeyCamera }=__require("src/core/journey.js");
+const { journeyCamera, DESCENT_START }=__require("src/core/journey.js");
 const { TreeDecorations }=__require("src/effects/decorations.js");
 const { FramePacing }=__require("src/core/performance.js");
 const { WinterEnvironment, StardustCelebration }=__require("src/effects/winter.js");
@@ -924,6 +924,12 @@ class Application {
     this.tree.rotation.y=this.rotation;this.tree.rotation.x=this.pitch;
     this.memory.positionHints();
     applyInteractionDisplayFit(this);
+    // The dock fit belongs to the settled scene, not the mobile sky composition.
+    // Compensate star-centre spacing only; billboard size and camera stay intact.
+    const mobileSky=this.frame.aspect<1&&this.canvas.clientWidth<=700;
+    this.opening.stars.scale.x=this.opening.dust.scale.x=mobileSky?1/(this.interactionDisplayFit?.scale??1):1;
+    // The wider fitted frustum must not reveal the tree during the star-only pause.
+    this.tree.visible=!mobileSky||this.reduced||s.time>=DESCENT_START;
     journeyCamera(s.time,this.frame,null,this.camera.position,this.cameraTarget);this.camera.lookAt(this.cameraTarget);
     for(const layer of this.treeLayers)layer.update(this.time,s.reveal*this.formation,1,motion,this.reduced?2:elapsed);
     if(firstEntry)this.snowBridge?.update(this.frame,this.camera,s.descent);else this.snowBridge?.reset();this.snow.update(this.time,1,firstEntry?1.15-.15*s.descent:s.snow,motion,2);this.sky.update(this.time,1,1,motion,elapsed);
