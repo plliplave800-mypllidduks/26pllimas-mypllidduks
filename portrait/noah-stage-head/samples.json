@@ -1,0 +1,21 @@
+{
+  "width": 736,
+  "height": 1221,
+  "stride": 11,
+  "count": 68672,
+  "crop": {
+    "cx": 389,
+    "cy": 365,
+    "height": 820
+  },
+  "regions": {
+    "0": 34375,
+    "7": 1309,
+    "9": 822,
+    "8": 1234,
+    "1": 29830,
+    "11": 1102
+  },
+  "referenceSha256": "3690f14bf9c9a6cfcda7faaff541a9fc341aecf2002a5591ed798c1c33109aff",
+  "scope": "new frontal head, complete visible left/right ornaments and headset only; no jacket, source background or watermark"
+}

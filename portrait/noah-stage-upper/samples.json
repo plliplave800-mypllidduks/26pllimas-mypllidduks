@@ -1,0 +1,18 @@
+{
+  "width": 736,
+  "height": 1221,
+  "stride": 11,
+  "count": 93949,
+  "crop": {
+    "cx": 368,
+    "cy": 606,
+    "height": 1230
+  },
+  "regions": {
+    "1": 7206,
+    "6": 85761,
+    "12": 982
+  },
+  "lockedHeadSha256": "92d3ea0d7cf9344e9d6528550d7e7222c6ccecf950d22fdcf1ff5e5adc5d5aa1",
+  "scope": "visible neck, pale collar/lapels, shoulders, dark jacket/shirt, supported buttons and lower ornament; source watermark excluded"
+}

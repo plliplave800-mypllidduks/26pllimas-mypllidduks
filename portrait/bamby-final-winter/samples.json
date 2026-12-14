@@ -1,0 +1,31 @@
+{
+  "width": 518,
+  "height": 680,
+  "stride": 11,
+  "count": 96047,
+  "crop": {
+    "cx": 238,
+    "cy": 327,
+    "height": 710
+  },
+  "regions": {
+    "2": 23646,
+    "4": 13272,
+    "6": 1137,
+    "0": 12343,
+    "1": 26898,
+    "12": 612,
+    "10": 453,
+    "11": 171,
+    "7": 17515
+  },
+  "eyeRegions": {
+    "1": 144,
+    "12": 612,
+    "10": 453,
+    "11": 171
+  },
+  "referenceSha256": "0ba95724cdf1dae0fce238dd71e28b72ab230a60b059e40f4cc3af324363ce09",
+  "scope": "head/hat/sunglasses/star and all SOURCE-VISIBLE braids/tassels only; source-left braid exits and re-enters frame; no invented connecting segment; no clothing or background",
+  "pipeline": "YEJUN native pixel Sobel*1.7 + feature Gaussian; approved EUNHO Variant A rendering control"
+}

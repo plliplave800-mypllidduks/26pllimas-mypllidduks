@@ -1,0 +1,22 @@
+{
+  "width": 518,
+  "height": 680,
+  "stride": 11,
+  "count": 149528,
+  "crop": {
+    "cx": 238,
+    "cy": 327,
+    "height": 710
+  },
+  "regions": {
+    "7": 1451,
+    "14": 104458,
+    "13": 43619
+  },
+  "lockedHeadSha256": "1c46eb87277e22a284b6f661abc218b892cb733d971c259a73a36bfdadef3b01",
+  "scope": "Source-visible raised hood, collar, high-neck shirt, padded vest, zipper, shoulder/sleeve contours plus local source-supported braid edge completion; no new anatomy, no lower-body extension",
+  "lowerFade": [
+    555,
+    679
+  ]
+}

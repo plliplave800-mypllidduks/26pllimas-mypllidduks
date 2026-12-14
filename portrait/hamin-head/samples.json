@@ -1,0 +1,17 @@
+{
+  "width": 736,
+  "height": 1134,
+  "stride": 11,
+  "count": 27279,
+  "crop": {
+    "cx": 355,
+    "cy": 307,
+    "height": 580
+  },
+  "regions": {
+    "0": 17095,
+    "1": 10184
+  },
+  "scope": "initial head/hair/ear and upper-neck proof only; no clothing, necklace or source-card background",
+  "referenceSha256": "7d903c43ac02b1b0badcb8826a9ddd7aab59e266cd495faf250b763791601118"
+}

@@ -1,0 +1,11 @@
+{
+  "width": 736,
+  "height": 1103,
+  "stride": 11,
+  "count": 31752,
+  "crop": {
+    "cx": 364,
+    "cy": 375,
+    "height": 660
+  }
+}

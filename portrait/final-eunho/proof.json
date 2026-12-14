@@ -1,0 +1,12 @@
+{
+  "width": 736,
+  "height": 1103,
+  "stride": 11,
+  "count": 148435,
+  "approvedHeadRows": 31752,
+  "crop": {
+    "cx": 368,
+    "cy": 560,
+    "height": 1160
+  }
+}

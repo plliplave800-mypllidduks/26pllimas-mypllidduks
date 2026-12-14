@@ -1,0 +1,18 @@
+{
+  "width": 736,
+  "height": 1134,
+  "stride": 11,
+  "count": 45398,
+  "crop": {
+    "cx": 355,
+    "cy": 440,
+    "height": 760
+  },
+  "regions": {
+    "9": 40763,
+    "1": 3404,
+    "11": 1231
+  },
+  "headSha256": "88c27a4160ba9e9a9d4f1592daecac2a54aa39f5ce9278b6a0eed015c10cc5ef",
+  "scope": "visible neck, upper chest, jacket collar/seams/buttons/zipper, inner shirt and original chain/pendant; knee and card excluded"
+}
