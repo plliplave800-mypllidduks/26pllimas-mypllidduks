@@ -956,6 +956,9 @@ class Application {
   // Welcome uses the same renderer, opening aurora, sky, snow buffers and clock.
   // Only the atmosphere is visible; the approved star timeline remains at zero.
   renderInvitation(){
+    // Reserve the mobile dock projection before the first sky frame, not after
+    // the invitation fade. Entry must not change the surrounding star field.
+    if(this.frame.aspect<1&&this.canvas.clientWidth<=700){this.memory.positionHints();applyInteractionDisplayFit(this);}
     const motion=this.reduced?0:1,time=this.reduced?0:this.time;
     journeyCamera(0,this.frame,null,this.camera.position,this.cameraTarget);this.camera.lookAt(this.cameraTarget);
     this.tree.visible=false;this.opening.update(0,this.reduced);this.opening.group.visible=true;this.opening.stars.visible=false;this.opening.dust.visible=false;
